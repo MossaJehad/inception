@@ -1,25 +1,28 @@
 ---
 name: Feature request
-about: Suggest a focused improvement to the project or documentation
-title: ""
+about: Suggest a focused improvement to the stack, tooling, portfolio, or documentation
+title: "[Feature]: "
+labels:
+  - enhancement
+assignees:
+  - MossaJehad
 ---
 
-Check the roadmap and explain how this fits the 42 subject and current project
-stage. Do not include credentials or private information.
+> Check [docs/ROADMAP.md](https://github.com/MossaJehad/inception/blob/main/docs/ROADMAP.md) and the 42 subject constraints in [inception_subject.txt](https://github.com/MossaJehad/inception/blob/main/inception_subject.txt) before proposing new functionality. Never include credentials or private information.
 
-## Problem or need
+## Problem or motivation
 
-Who would benefit, and what is currently difficult or missing?
+What problem does this solve, or what gap currently exists?
 
-## Proposed change
+## Proposed solution
 
-Describe the intended outcome and affected documentation or services.
+Describe the intended behavior and which services, scripts, or documentation files would be affected.
 
-## Alternatives
+## Alternatives considered
 
-Describe alternatives you considered and relevant tradeoffs.
+Briefly note any alternative approaches or tradeoffs you considered.
 
-## Scope and validation
+## Scope & verification
 
-Is this mandatory work, a bonus, or repository maintenance? How could the change
-be verified?
+- **Category:** (Mandatory subject requirement / Bonus / Maintenance / Documentation)
+- **Verification plan:** How should this change be tested (e.g., `make test`, manual check, VM validation)?

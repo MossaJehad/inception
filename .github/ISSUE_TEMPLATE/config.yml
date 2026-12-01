@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security Policy
+    url: https://github.com/MossaJehad/inception/blob/main/SECURITY.md
+    about: Do not report security vulnerabilities or exposed credentials in public issues. Read SECURITY.md first.
+  - name: Support & Troubleshooting Guide
+    url: https://github.com/MossaJehad/inception/blob/main/SUPPORT.md
+    about: Check SUPPORT.md and USER_DOC.md before opening a general usage question.
+  - name: Accessibility Statement
+    url: https://github.com/MossaJehad/inception/blob/main/ACCESSIBILITY.md
+    about: Review supported surfaces, known limitations, and accessibility guidelines.

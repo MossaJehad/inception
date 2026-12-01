@@ -1,32 +1,37 @@
 ---
 name: Bug report
-about: Report a reproducible defect in the existing project
-title: ""
+about: Report a reproducible defect in the Docker stack, scripts, portfolio, or documentation
+title: "[Bug]: "
+labels:
+  - bug
+assignees:
+  - MossaJehad
 ---
 
-Please read SECURITY.md for sensitive findings. Never include credentials or
-private logs. The repository currently contains a scaffold; check the roadmap
-before reporting missing runtime functionality.
+> For security vulnerabilities or exposed credentials, follow [SECURITY.md](https://github.com/MossaJehad/inception/blob/main/SECURITY.md) instead of opening a public issue. Never post passwords, tokens, certificates, or unsanitized logs.
 
-## Problem
+## Summary
 
-Describe the defect and which files or behavior are affected.
+A clear and concise description of the bug and the affected service, script, or document (e.g., `nginx`, `wordpress`, `mariadb`, `static_site`, `Makefile`, `docs/`).
 
 ## Steps to reproduce
 
-1. Describe the first step.
-2. Describe the next step.
+1. Run or open `...`
+2. Perform `...`
+3. Observe `...`
 
-## Expected and actual behavior
+## Expected vs. actual behavior
 
-Explain what should happen and what happened instead.
+- **Expected:** What should have happened.
+- **Actual:** What happened instead.
 
 ## Environment
 
-- Revision or branch:
-- Host/VM operating system, if relevant:
-- Docker Engine and Compose versions, if relevant:
+- **Git commit / branch:**
+- **Host / VM OS:** (e.g., Debian 12 VM, Ubuntu 24.04)
+- **Docker Engine & Compose version:** (`docker --version && docker compose version`)
+- **Rootless or rootful Docker / `HTTPS_PORT`:** (e.g., rootful / `443`, or rootless / `8443`)
 
-## Evidence
+## Sanitized logs or evidence
 
-Include a minimal example or sanitized output, and describe any checks you ran.
+Paste minimal, sanitized output from `make ps`, `make logs`, or `make test` (remove any secrets or private host paths).
